@@ -1,50 +1,35 @@
-# Welcome to your Expo app 👋
+# 🎂 MiPastelería
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**MiPastelería** es una aplicación móvil diseñada para pasteleros y reposteros que necesitan calcular el costo real de sus productos de forma rápida y sencilla, directamente desde su teléfono.
 
-## Get started
+---
 
-1. Install dependencies
+## ¿Qué problema soluciona?
 
-   ```bash
-   npm install
-   ```
+Muchos pasteleros artesanales fijan sus precios de forma intuitiva, sin saber con exactitud cuánto les cuesta producir cada pieza. Esto lleva a vender por debajo del costo real, perder dinero sin saberlo o no poder escalar su negocio con confianza.
 
-2. Start the app
+**MiPastelería** resuelve ese problema al permitirte:
 
-   ```bash
-   npx expo start
-   ```
+- **Gestionar tu inventario de ingredientes** con precios actualizados y unidades de medida flexibles (kg, L, pz, etc.).
+- **Calcular el costo exacto de una receta** especificando las cantidades de cada ingrediente utilizadas.
+- **Dividir el costo total entre el número de piezas** para conocer el costo por unidad.
+- **Guardar recetas con su desglose de costos** para consultarlas en cualquier momento.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Stack tecnológico
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+| Tecnología | Uso |
+|---|---|
+| **React Native** | Framework principal para la UI multiplataforma |
+| **Expo** | Toolchain y runtime para desarrollo y distribución |
+| **Expo Router** | Navegación basada en el sistema de archivos |
+| **TypeScript** | Tipado estático en todo el proyecto |
+| **AsyncStorage** | Persistencia local de ingredientes y recetas guardadas |
+| **React Native Reanimated** | Animaciones fluidas en la interfaz |
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## Plataformas
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Compatible con **Android**, **iOS** y **Web** gracias a Expo.
